@@ -1,0 +1,24 @@
+{
+  "pessoas": 3,
+  "dias": 3,
+  "cenario": "apagao",
+  "tem_pet": true,
+  "tem_bebe": false,
+  "medicamentos_continuos": true,
+  "itens_presentes": [
+    "agua_reserva",
+    "filtro_agua",
+    "comida_72h",
+    "abridor",
+    "primeiros_socorros",
+    "lanterna",
+    "powerbank",
+    "docs_copias",
+    "dinheiro_vivo",
+    "higiene_basica",
+    "canivete",
+    "apito",
+    "celular_carregado",
+    "troca_roupa"
+  ]
+}
